@@ -1,0 +1,7 @@
+- insecure-code-detection -> Insecure Code Detection
+- sbom -> SBOM
+- dast -> DAST
+- criticality_score - > Criticality Score
+- scorecard -> Scorecard
+- sast -> SAST
+- LLM Benchmark -> LLM Benchmark
